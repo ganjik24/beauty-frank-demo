@@ -69,7 +69,7 @@ function renderShell() {
           <div class="footer-bottom"><span>© <span data-year></span> BEAUTY FRANK. Красноярск.</span><span>* Instagram принадлежит Meta, деятельность которой запрещена в РФ.</span></div>
         </div>
       </footer>
-      <button class="back-to-top" type="button" aria-label="Вернуться наверх">↑</button>`;
+      <button class="back-to-top" type="button" aria-label="Вернуться наверх">Наверх</button>`;
   }
 }
 
