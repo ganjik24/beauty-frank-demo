@@ -2250,3 +2250,47 @@ svg {
     font-size: clamp(1.82rem, 9vw, 2.35rem);
   }
 }
+
+/* Mobile home portrait and social preview update. */
+@media (max-width: 700px) {
+  .hero--founder .hero-media {
+    inset: 0;
+  }
+
+  .hero--founder .home-hero-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 58% center;
+    transform: none;
+  }
+
+  .hero--founder .hero-media::after {
+    background:
+      linear-gradient(0deg, rgba(6, 23, 20, .98) 0%, rgba(6, 23, 20, .78) 24%, rgba(6, 23, 20, .18) 60%, rgba(6, 23, 20, .08) 100%),
+      linear-gradient(90deg, rgba(6, 23, 20, .45), rgba(6, 23, 20, .05) 72%, rgba(6, 23, 20, .18));
+  }
+}
+
+/* Focal crop for the expert-image service card. */
+.service-card--expert-chair img {
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+@media (max-width: 700px) {
+  .service-card--expert-chair img {
+    object-position: center 34%;
+  }
+}
+
+/* Preserve the full seated portrait in leadership cards. */
+.founder-card--ekaterina-chair img {
+  object-fit: cover;
+  object-position: center center;
+  transform: none;
+}
+
+.founder-card--ekaterina-chair:hover img {
+  transform: none;
+}
